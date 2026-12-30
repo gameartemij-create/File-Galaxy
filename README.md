@@ -1,14 +1,16 @@
 # File Galaxy · Odyssey 0.4.0
 
+**[Download for Windows x64 · 6.0 MiB](https://github.com/gameartemij-create/File-Galaxy/releases/download/v0.4.0/FileGalaxyOdyssey.exe)** · [Release notes](https://github.com/gameartemij-create/File-Galaxy/releases/tag/v0.4.0) · [SHA-256](https://github.com/gameartemij-create/File-Galaxy/releases/download/v0.4.0/SHA256SUMS.txt)
+
 Explore Windows folders as a 3D galaxy. Fly between planets, search indexed names and see which folders use the most space. File Galaxy is a portable, read-only Windows x64 app built with Rust and Direct3D 11. The interface is in Russian.
 
 Double-click a planet to open a folder. Select **Измерить** to include its subfolders in disk usage. Scans stay on your computer. To try the galaxy with fictional data, run `FileGalaxyOdyssey.exe --demo --tour`.
 
-[Build and test](#build) · [Architecture](docs/ARCHITECTURE.md) · [Benchmarks](docs/PERFORMANCE.md)
+[Build and test](#build) · [Architecture](docs/ARCHITECTURE.md) · [Benchmarks](docs/PERFORMANCE.md) · [Third-party notices](docs/THIRD-PARTY-NOTICES.txt)
 
 ## Быстрый старт
 
-Запустите **FileGalaxyOdyssey.exe** на Windows x64. Приложение не требует установки, подписи у EXE нет. При самостоятельной сборке имя файла будет **file-galaxy.exe**.
+[Скачайте FileGalaxyOdyssey.exe](https://github.com/gameartemij-create/File-Galaxy/releases/download/v0.4.0/FileGalaxyOdyssey.exe) и запустите на Windows x64. Приложение не требует установки, подписи у EXE нет. При самостоятельной сборке имя файла будет **file-galaxy.exe**.
 
 Окно, интерфейс, индекс и управление рендером написаны на Rust. Direct3D 11 выполняет шейдеры HLSL. Планеты и кольца состоят из треугольников. Центральную спираль и маленькие галактики на заднем плане формируют звёзды с разными координатами и глубиной. Приложение не скачивает изображения и не передаёт данные.
 
@@ -63,7 +65,7 @@ Double-click a planet to open a folder. Select **Измерить** to include i
 
 Use Rust with a working Windows linker and the system Direct3D compiler. From the repository root, run the commands below in PowerShell. The test script adds a temporary inaccessible directory and a junction loop inside a disposable test folder.
 
-На Windows x64 нужен Rust с рабочим линкером и системной библиотекой d3dcompiler_47.dll. Сборка проверена на Windows 10 с Rust 1.101.0, x86_64-pc-windows-gnu.
+На Windows x64 нужен Rust с рабочим линкером и системной библиотекой d3dcompiler_47.dll. Сборка проверена на Windows 10 с Rust 1.101.0, x86_64-pc-windows-gnu. Для [публичного релиза](.github/workflows/release.yml) GitHub Actions собирает версию x64 MSVC и запускает тесты на Windows.
 
 ```powershell
 cargo build --release --locked
