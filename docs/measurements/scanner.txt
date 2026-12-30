@@ -1,0 +1,3 @@
+10000 files, elapsed 23.4282ms, CPU 0.0312s, peak working set 6.72 MiB, search 751.2µs, 110 matches
+100000 files, elapsed 271.5735ms, CPU 0.2812s, peak working set 16.74 MiB, search 5.493ms, 1100 matches
+1000000 files, elapsed 635.4971ms, CPU 0.5781s, peak working set 118.39 MiB, search 54.415ms, 11000 matches
